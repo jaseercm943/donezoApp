@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "@radix-ui/themes/styles.css";
+
+
+body {
+    font-family: "inter, sans-serif";
+   
+    
+}

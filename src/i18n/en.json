@@ -1,0 +1,98 @@
+{
+    "sidebar":{
+        "marketing": "Marketing Agency OS",
+        "Platform": "PLATFORM",
+        "Dashboard": "Dashboard",
+        "Projects": "Projects",
+        "Tasks": "Tasks",
+        "Clients": "Clients",
+        "Products": "Products",
+        "Documents": "Documents",
+        "Tools": "Tools",
+        "Team": "Team",
+        "Profitability": "Profitability",
+        "Finance": "Finance",
+        "Communication": "Communication",
+        "settings": "settings"
+    },
+    "projects":{
+        "Cards":"Cards",
+        "Table":"Table",
+        "searchPlaceholder":"Search project...",
+        "Filters":"Filters",
+        "All_Statuses":"All Statuses",
+        "All_Clients":"All Cleints",
+        "All Products":"All Products",
+        "Most_Recent":"Most Recent",
+        "New_Project":"New Project"
+    },
+    "Cards":{
+        "Project":"Project",
+        "Client":"Client",
+        "Owner":"Owner",
+        "Type":"Type",
+        "Status":"Status",
+        "Progress":"Progress",
+        "Timeline":"Timeline",
+        "Profitability":"Profitability",
+        "NPS":"NPS",
+        "Actions":"Actions",
+        "View_details":"View details"
+    },
+    
+  "header": {
+    "Performance Agency": "Performance Agency",
+    "Digital Marketing Hub":"Digital Marketing Hub",
+    "Creative Agency Co.":"Creative Agency Co.",
+    "Agency Configuration": "Agency Configuration",
+
+    "inputPlaceholder": "Search",
+    "redButton": "New",
+    "Employee Name": "Employee Name"
+  },
+  "projectaddModal": {
+    "ADD_NEW_PROJECT": "Add New Project",
+    "Project_Name": "Project Name",
+    "ClientName": "Client Name",
+    "OwnerName": "Owner Name",
+    "Type": "Type",
+    "Status": "Status",
+    "Progress": "Progress",
+    "TimeLine": "Timeline",
+    "Profitability": "Profitability",
+    "NPS_Value": "NPS Value",
+    "Cancel": "Cancel",
+    "ADD": "Add"
+  },
+  "projectEditModal": {
+    "EDIT_PROJECT": "Edit Project",
+    "Update": "Update"
+  },
+  "allStatuses": {
+    "On_hold": "On Hold",
+    "Risk": "Risk",
+    "Completed": "Completed",
+    "pending": "Pending"
+  },
+  "Languages": {
+    "English": "English",
+    "Espanyol": "Espanyol"
+  },
+  "ProfileDropDown": {
+    "number": "1",
+    "profileSymbol": "NE",
+    "profileName": "Employee Name",
+    "profileEmail": "ne@example.com",
+    "profileRole": "Super Admin",
+    "profilesub": "Switch User",
+    "dropContent1": "Super Admin",
+    "dropContent2": "Manager",
+    "dropContent3": "Finance",
+    "dropContent4": "Specialist"
+  }
+
+
+    
+
+    
+}

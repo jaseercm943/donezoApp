@@ -1,0 +1,97 @@
+{
+    "sidebar": {
+        "marketing": "Agencia de Marketing OS",
+        "Platform": "PLATAFORMA",
+        "Dashboard": "Panel de control",
+        "Projects": "Proyectos",
+        "Tasks": "Tareas",
+        "Clients": "Clientes",
+        "Products": "Productos",
+        "Documents": "Documentos",
+        "Tools": "Herramientas",
+        "Team": "Equipo",
+        "Profitability": "Rentabilidad",
+        "Finance": "Finanzas",
+        "Communication": "Comunicación",
+        "settings": "Ajustes"
+    },
+    "projects": {
+        "Cards": "Tarjetas",
+        "Table": "Tabla",
+        "searchPlaceholder": "Buscar proyecto...",
+        "Filters": "Filtros",
+        "All_Statuses": "Todos los estados",
+        "All_Clients": "Todos los clientes",
+        "All Products": "Todos los productos",
+        "Most_Recent": "Más reciente",
+        "New_Project": "Nuevo proyecto"
+    },
+    
+  "Cards": {
+    "Project": "Proyecto",
+    "Client": "Cliente",
+    "Owner": "Propietario",
+    "Type": "Tipo",
+    "Status": "Estado",
+    "Progress": "Progreso",
+    "Timeline": "Cronograma",
+    "Profitability": "Rentabilidad",
+    "NPS": "NPS",
+    "Actions": "Acciones",
+    "View_details": "Ver detalles"
+  },
+  
+  "header": {
+    "Performance Agency": "Agencia Performanzia",
+    "Digital Marketing Hub": "Centro de Marketing Digital",
+    "Creative Agency Co.": "Agencia Creativa S.A.",
+    "Agency Configuration": "Configuración de agencia",
+    "inputPlaceholder": "Búsqueda",
+    "redButton": "Nuevo",
+    "Employee Name": "NombreEmpleado"
+  },
+  "projectaddModal": {
+    "ADD_NEW_PROJECT": "AÑADIR NUEVO PROYECTO",
+    "Project_Name": "Nombre del proyecto",
+    "ClientName": "Nombre del cliente",
+    "OwnerName": "Nombre del propietario",
+    "Type": "Tipo",
+    "Status": "Estado",
+    "Progress": "Progreso",
+    "TimeLine": "Cronograma",
+    "Profitability": "Rentabilidad",
+    "NPS_Value": "Valor NPS",
+    "Cancel": "Cancelar",
+    "ADD": "Añadir"
+  },
+  "projectEditModal": {
+    "EDIT_PROJECT": "EDITAR PROYECTO",
+    "Update": "Actualizar"
+  },
+  "allStatuses": {
+    "On_hold": "En espera",
+    "Risk": "Riesgo",
+    "Completed": "Completado",
+    "pending": "Pendiente"
+  },
+  "Languages": {
+    "English": "English",
+    "Espanyol": "Espanyol"
+  },
+  "ProfileDropDown": {
+    "number": "1",
+    "profileSymbol": "NE",
+    "profileName": "Nombre del empleado",
+    "profileEmail": "ne@example.com",
+    "profileRole": "Superadministrador",
+    "profilesub": "Cambiar de usuario",
+    "dropContent1": "Superadministrador",
+    "dropContent2": "Gerente",
+    "dropContent3": "Finanzas",
+    "dropContent4": "Especialista"
+  }
+
+
+
+
+}
